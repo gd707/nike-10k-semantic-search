@@ -11,14 +11,14 @@ Search a 107-page annual report by meaning. This project retrieves the most rele
 
 ## Results
 
+### Chunking
+![Chunking](images/chunking.png)
+
 ### Revenue query
 ![Revenue query](images/revenue_query.png)
 
 ### Risk factors query
 ![Risk query](images/risk_query.png)
-
-### Chunking
-![Chunking](images/chunking.png)
 
 ## How to run
 1. Download the [Nike FY2023 10-K](https://investors.nike.com/sec-filings/all-sec-filings/content/0000320187-23-000039/0000320187-23-000039.pdf) and save it as `nike_10k_2023.pdf`
