@@ -24,3 +24,5 @@ Search a 107-page annual report by meaning. This project retrieves the most rele
 1. Download the [Nike FY2023 10-K](https://investors.nike.com/sec-filings/all-sec-filings/content/0000320187-23-000039/0000320187-23-000039.pdf) and save it as `nike_10k_2023.pdf`
 2. `pip install -r requirements.txt`
 3. Run `nike.ipynb`
+
+📧 [devenderpr73@gmail.com](mailto:devenderpr73@gmail.com) · 🔗 [LinkedIn](https://www.linkedin.com/in/devenderkumar7)
